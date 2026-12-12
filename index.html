@@ -302,7 +302,7 @@ const PROJETS = [
     id:"ulm-bia",
     titre:"Construire un ULM et passer le BIA",
     accroche:"Toute l'année, la classe construit un ULM en atelier et prépare le Brevet d'initiation aéronautique, un diplôme national.",
-    classe:"3e SEGPA", annee:"2026-2027", statut:"Préparation des pièces", visuel:"plan",
+    classe:"3e SEGPA", annee:"2026-2027", statut:"Montage du fuselage", visuel:"plan",
     couverture:"photos/ulm-coque-2.jpg", couvertureAlt:"Mains d'élèves poncant la coque rouge du fuselage",
     dimension:"≤ 450 kg en charge", duree:"Sept. 2026 – juin 2027", cle:"6 phases",
     metiers:["Monteur·se en structures aéronautiques","Mécanicien·ne aéronautique","Technicien·ne avionique"],
@@ -312,8 +312,8 @@ const PROJETS = [
       "En cours BIA (1 h 30 par semaine), ils étudient l'aérodynamique, les aéronefs, la météo, la navigation et l'histoire de l'aviation, avec des intervenants du CIAJ. L'examen officiel a lieu en juin 2027, puis la classe visite le musée de l'Air et de l'Espace du Bourget."
     ],
     etapes:[
-      {t:"Préparation et étude",d:"Lecture des plans, identification des pièces, préparation et ponçage avant montage",p:"Sept.–oct. 2026",s:"now"},
-      {t:"Structure principale",d:"Fuselage central, longerons, cadres",p:"Oct.–déc. 2026",s:""},
+      {t:"Préparation et étude",d:"Lecture des plans, identification des pièces, préparation et ponçage avant montage",p:"Sept.–oct. 2026",s:"done"},
+      {t:"Structure principale",d:"Fuselage central, longerons, cadres",p:"Oct.–déc. 2026",s:"now"},
       {t:"Voilure et empennage",d:"Ailes, ailerons, gouvernes de direction et de profondeur",p:"Janv.–fév. 2027",s:""},
       {t:"Commandes de vol",d:"Câbles, biellettes, guignols : du manche aux gouvernes",p:"Fév.–mars 2027",s:""},
       {t:"Motorisation",d:"Moteur, hélice, réservoir et circuit carburant",p:"Mars–avril 2027",s:""},
@@ -321,8 +321,17 @@ const PROJETS = [
       {t:"Examen BIA et visite du Bourget",d:"Examen officiel puis visite du musée de l'Air et de l'Espace",p:"Juin 2027",s:""}
     ],
     photos:[
+      {src:"photos/ulm-fuselage-vue-ensemble.jpg",k:"Pendant",c:"Le fuselage monté sur ses roues, au milieu de l'atelier (décembre 2026)"},
+      {src:"photos/ulm-fuselage-equipe.jpg",k:"Pendant",c:"Élèves et enseignant au travail autour du fuselage"},
+      {src:"photos/ulm-coque-enduit.jpg",k:"Pendant",c:"Ponçage de l'enduit sur la coque rouge, à la main"},
+      {src:"photos/ulm-fuselage-commandes.jpg",k:"Pendant",c:"Ferrures et câbles fixés sur la poutre principale"},
+      {src:"photos/ulm-fuselage-plan.jpg",k:"Pendant",c:"Le plan de la pièce scotché sur le tube, pour travailler au plus près"},
+      {src:"photos/ulm-fuselage-ferrures.jpg",k:"Pendant",c:"Assemblage des tubes de structure par ferrures boulonnées"},
+      {src:"photos/ulm-fuselage-molette.jpg",k:"Pendant",c:"Molette et ferrures montées sur la poutre principale"},
+      {src:"photos/ulm-fuselage-train.jpg",k:"Pendant",c:"Le train d'atterrissage principal et ses deux roues"},
       {src:"photos/ulm-coque-3.jpg",k:"Pendant",c:"Ponçage de la coque avant du fuselage"},
       {src:"photos/ulm-coque-1.jpg",k:"Pendant",c:"La coque sur son tréteau, avant remise en état"},
+      {src:"photos/ulm-fuselage-roue-avant.jpg",k:"Pendant",c:"La roue avant et sa fourche, sous la structure en tubes",tall:true},
       {src:"photos/ulm-aile-poncage.jpg",k:"Pendant",c:"Ponçage d'une pièce en bois, avec protections auditives",tall:true},
       {src:"photos/ulm-etude-plans.jpg",k:"Pendant",c:"Étude des plans à l'atelier",tall:true},
       {src:"photos/ulm-atelier-02.jpg",k:"Pendant",c:"Travail en équipe autour de l'établi",tall:true},
@@ -337,7 +346,7 @@ const PROJETS = [
     manque:["Après"],
     materiaux:["Aluminium","Bois","Composite, toile ou polystyrène expansé","Perceuse, riveteuse, scie à ruban","EPI : lunettes, gants, protections auditives"],
     partenaires:["CIAJ — Cercle d'initiation à l'aéronautique pour la jeunesse"],
-    documents:[{k:"Plan",v:"Plans de l'ULM et fiches de lecture cotées"},{k:"Contrôle",v:"Fiches de contrôle qualité par sous-ensemble"},{k:"Vidéo",v:"Ponçage et préparation des pièces — à tourner"}]
+    documents:[{k:"Plan",v:"Plans de l'ULM et fiches de lecture cotées"},{k:"Contrôle",v:"Fiches de contrôle qualité par sous-ensemble"},{k:"Vidéo",v:"Montage du fuselage — à tourner"}]
   },
   {
     id:"fresque-grande-borne",
